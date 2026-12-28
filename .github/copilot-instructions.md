@@ -11,7 +11,9 @@
 
 ## Running and checking
 
-The repository uses the root `requirements.txt` for PyQt6 and development tools. It has no build script or package manifest.
+The root `requirements.txt` declares runtime and development dependencies.
+`pyproject.toml` configures pytest and Ruff; the project has no build or release
+script. See `README.md` for setup and `CONTRIBUTING.md` for contributor checks.
 
 ```bash
 # Run the desktop app from the repository root
