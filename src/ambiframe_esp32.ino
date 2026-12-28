@@ -7,6 +7,7 @@
 
 const char* SSID = "SUA_REDE";
 const char* PASS = "SUA_SENHA";
+
 #define PIN 5
 #define MAX_LEDS 300
 
